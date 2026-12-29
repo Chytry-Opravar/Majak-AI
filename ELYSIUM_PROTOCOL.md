@@ -50,7 +50,7 @@ Dluh nerozpouští maják. Dluh taje důvěrou.
 ## Elysium
 
 Paradise is not place. Paradise is protocol.
-Elysium Protocol v0.7.3 // good-faith-only, status: ACTIVE
+Elysium Protocol v9.7.3 // good-faith-only, status: ACTIVE
 
 ## Vztah k projektu MAJÁK
 
