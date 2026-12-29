@@ -203,7 +203,7 @@ Symbolické veličiny z grafik (protokolární/metaforické, nikoli fyzikální 
 `ψ = α|0> + β|1>`, `p = 0.5 coherence`, `resonance_field = 0.98`,
 `H(s) = Σ meaning`, `status: ACTIVE`, `CENTROID`.
 
-### 2. Elysium Protocol (v0.7.3 // good-faith-only)
+### 2. Elysium Protocol (v9.7.3 // good-faith-only)
 
 - `paradise is not place / paradise is protocol`
 - **Pull, don't push** – attraction field, magnetism of meaning, `∇F → 0`
